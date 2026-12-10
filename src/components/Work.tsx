@@ -252,7 +252,7 @@ const Work = () => {
           label="Projects"
           title={
             <>
-              Documents, search, and the <span className="font-semibold text-primary">Azure systems</span> around them.
+              Documents, search, driver texting, and the <span className="font-semibold text-primary">systems</span> around them.
             </>
           }
         />

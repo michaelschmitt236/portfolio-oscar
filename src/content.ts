@@ -1,10 +1,12 @@
 /**
  * All portfolio copy lives here so components only handle layout.
  *
- * Accuracy rule: every claim below comes from the résumé or from the public
- * product sites. Anything not supplied is left `undefined` and rendered as a
- * dev-only "missing" note (see components/Missing.tsx) — never invented.
+ * Accuracy rule: every claim below comes from the résumé, from the public
+ * product sites, or from skills John has supplied directly. Platform figures
+ * (customer counts and the like) are attributed to the product, never to John.
+ * Anything not supplied is left `undefined` and omitted — never invented.
  */
+import ChainImg from "@/assets/projects/chain.webp";
 import CradlImg from "@/assets/projects/cradl.webp";
 import ElmahImg from "@/assets/projects/elmah.webp";
 import TalliaImg from "@/assets/projects/tallia.webp";
@@ -24,8 +26,8 @@ export const profile = {
     "Software engineering lead with 9 years of experience building and operating applications. Shipped a Python extraction service on Microsoft Azure that cut median review time from 14 to 8 minutes per report. Builds C# services that recover interrupted jobs and leads engineers through design reviews, releases, and incidents.",
   location: "Colorado Springs, Colorado, United States",
   email: "johnchohon.1996@gmail.com",
-  phone: "(678) 561-7182",
-  phoneHref: "tel:+16785617182",
+  phone: "+1 (786) 496-3307",
+  phoneHref: "tel:+17864963307",
   /** Not on the résumé. */
   availability: undefined as string | undefined,
 };
@@ -87,6 +89,19 @@ export const featuredProjects: Project[] = [
     annotations: [
       { x: 52, y: 27, note: "Errors tied to an Azure Pipelines release." },
       { x: 78, y: 27, note: "Follow-up in Azure Boards." },
+    ],
+  },
+  {
+    title: "Chain",
+    category: "Freight · Driver texting",
+    link: "https://www.trychain.com/",
+    image: ChainImg,
+    problem: "Brokers need updates and paperwork from drivers on every active load, without asking drivers to install an app.",
+    summary:
+      "Chain texts drivers about their load and logs each reply to the TMS. Drivers answer in the thread and send proof of delivery as a photo, and anything Chain's AI can't resolve reaches the load's team by email, Slack, or Teams. Chain reports serving more than 100 freight brokerages and 3PLs.",
+    annotations: [
+      { x: 61, y: 42, note: "Chain texts the driver the pickup number." },
+      { x: 67.5, y: 53.5, note: "The driver replies by text, and the check-in is written to the TMS." },
     ],
   },
   {
@@ -365,11 +380,24 @@ export const skillCategories = [
   },
   {
     category: "Application development",
-    skills: ["C#", ".NET", "ASP.NET Core", "TypeScript", "React"],
+    skills: ["C#", ".NET", "ASP.NET Core", "TypeScript", "React", "Celery background jobs", "Webhooks and status callbacks"],
+  },
+  {
+    category: "Messaging and voice",
+    skills: [
+      "Twilio Programmable Messaging",
+      "Twilio Voice",
+      "Messaging Services",
+      "A2P 10DLC brand and campaign registration",
+      "Trust Hub ISV secondary customer profiles",
+      "SMS opt-in evidence and STOP handling",
+      "SHAKEN/STIR, CNAM, and Voice Integrity",
+      "Number cutover and rollback",
+    ],
   },
   {
     category: "Databases",
-    skills: ["SQL", "Azure SQL Database", "SQL Server", "Schema migrations", "Query tuning"],
+    skills: ["SQL", "PostgreSQL", "Azure SQL Database", "SQL Server", "Schema migrations", "Query tuning"],
   },
   {
     category: "Azure infrastructure",
