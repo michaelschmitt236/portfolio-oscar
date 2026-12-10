@@ -380,19 +380,15 @@ export const skillCategories = [
   },
   {
     category: "Application development",
-    skills: ["C#", ".NET", "ASP.NET Core", "TypeScript", "React", "Celery background jobs", "Webhooks and status callbacks"],
-  },
-  {
-    category: "Messaging and voice",
     skills: [
-      "Twilio Programmable Messaging",
-      "Twilio Voice",
-      "Messaging Services",
-      "A2P 10DLC brand and campaign registration",
-      "Trust Hub ISV secondary customer profiles",
-      "SMS opt-in evidence and STOP handling",
-      "SHAKEN/STIR, CNAM, and Voice Integrity",
-      "Number cutover and rollback",
+      "C#",
+      ".NET",
+      "ASP.NET Core",
+      "TypeScript",
+      "React",
+      "Celery background jobs",
+      "Webhooks and status callbacks",
+      "Twilio SMS and Voice (A2P 10DLC)",
     ],
   },
   {
