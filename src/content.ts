@@ -2,11 +2,14 @@
  * All portfolio copy lives here so components only handle layout.
  *
  * Accuracy rule: every claim below comes from the résumé, from the public
- * product sites, or from skills John has supplied directly. Platform figures
- * (customer counts and the like) are attributed to the product, never to John.
+ * product sites, or from skills, roles, and results John has supplied directly.
+ * Platform figures (customer counts and the like) are attributed to the
+ * product, never to John; `contribution` and `outcome` are John's own work.
  * Anything not supplied is left `undefined` and omitted — never invented.
  */
 import ChainImg from "@/assets/projects/chain.webp";
+import OverjoyImg from "@/assets/projects/overjoy.webp";
+import LaunchPalImg from "@/assets/projects/launchpal.webp";
 import CradlImg from "@/assets/projects/cradl.webp";
 import ElmahImg from "@/assets/projects/elmah.webp";
 import TalliaImg from "@/assets/projects/tallia.webp";
@@ -105,6 +108,19 @@ export const featuredProjects: Project[] = [
     ],
   },
   {
+    title: "Overjoy",
+    category: "Wholesale sales · Reorders",
+    link: "https://www.overjoy.ai/",
+    image: OverjoyImg,
+    problem: "A wholesale team needs to see which retailers are due to reorder and who to follow up with next.",
+    summary:
+      "Overjoy's wholesale CRM shows what each retailer ordered, spots who is due for a restock, and follows up with a link to reorder.",
+    annotations: [
+      { x: 78, y: 80.5, note: "What each retailer ordered, and who is due for a restock." },
+      { x: 21, y: 48.5, note: "AI agents draft follow-ups and personal reorder reminders." },
+    ],
+  },
+  {
     title: "Tallia",
     category: "Tax research · Citations",
     link: "https://tallia.ai/research",
@@ -113,6 +129,19 @@ export const featuredProjects: Project[] = [
     summary:
       "Tallia answers from legislation, tax authority guidance, and case law. Hovering a numbered citation shows the source title and the supporting passage beside the answer.",
     annotations: [{ x: 74, y: 48, note: "Numbered citations through the analysis." }],
+  },
+  {
+    title: "LaunchPal",
+    category: "Food & beverage · Prospecting",
+    link: "https://www.launchpal.io/",
+    image: LaunchPalImg,
+    problem: "A food or drink brand's outreach is wasted on stores that would never stock the product.",
+    summary:
+      "LaunchPal finds cafés, grocers, and gyms that fit a food or drink brand, writes to each buyer, and brings every reply into one inbox. Follow-ups to a store stop as soon as it replies.",
+    annotations: [
+      { x: 31, y: 25, note: "Replies from every sending mailbox land in one inbox." },
+      { x: 82, y: 68.5, note: "Each reply is matched to its store, even when a buyer answers from another address." },
+    ],
   },
   {
     title: "Quepid",
@@ -285,7 +314,7 @@ export const experiences = [
   {
     company: "Kiewit",
     role: "Lead AI Software Engineer",
-    location: "Remote from Colorado Springs, Colorado, United States",
+    location: "Remote from Colorado Springs, Colorado, United States · Part-time",
     period: "Oct 2026 – Present",
     start: "2026",
     oneLine: "A Python search pilot for estimators reviewing bid specifications, with citation checks and incremental indexing.",
